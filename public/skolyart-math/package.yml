@@ -73,6 +73,8 @@ matches:
   - trigger: ":\\cap "
     replace: "∩"
   # Order Theory
+  - trigger: ":\\ne "
+    replace: "≠"
   - trigger: ":\\approx "
     replace: "≈"
   - trigger: ":\\le "

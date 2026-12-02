@@ -1,0 +1,3 @@
+[submodule "espanso-packages-private"]
+	path = private
+	url = https://github.com/skolyart/espanso-packages-private
